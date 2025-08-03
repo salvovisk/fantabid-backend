@@ -1,0 +1,33 @@
+
+[functions.place-bid]
+enabled = true
+verify_jwt = true
+import_map = "./functions/place-bid/deno.json"
+# Uncomment to specify a custom file path to the entrypoint.
+# Supported file extensions are: .ts, .js, .mjs, .jsx, .tsx
+entrypoint = "./functions/place-bid/index.ts"
+# Specifies static files to be bundled with the function. Supports glob patterns.
+# For example, if you want to serve static HTML pages in your function:
+# static_files = [ "./functions/place-bid/*.html" ]
+
+[functions.nominate-player]
+enabled = true
+verify_jwt = true
+import_map = "./functions/nominate-player/deno.json"
+# Uncomment to specify a custom file path to the entrypoint.
+# Supported file extensions are: .ts, .js, .mjs, .jsx, .tsx
+entrypoint = "./functions/nominate-player/index.ts"
+# Specifies static files to be bundled with the function. Supports glob patterns.
+# For example, if you want to serve static HTML pages in your function:
+# static_files = [ "./functions/nominate-player/*.html" ]
+
+[functions.create-league]
+enabled = true
+verify_jwt = true
+import_map = "./functions/create-league/deno.json"
+# Uncomment to specify a custom file path to the entrypoint.
+# Supported file extensions are: .ts, .js, .mjs, .jsx, .tsx
+entrypoint = "./functions/create-league/index.ts"
+# Specifies static files to be bundled with the function. Supports glob patterns.
+# For example, if you want to serve static HTML pages in your function:
+# static_files = [ "./functions/create-league/*.html" ]
